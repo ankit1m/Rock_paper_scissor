@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="">
+
 </head>
 
 <body>
@@ -22,18 +22,18 @@
         <br>
         <div id="main_box">
             <div id="card">
-                <button id="rock">
+                <button id="rock" onclick="playgame('rock')">
                     <img src="Rock.png">Rock
                 </button>
             </div>
             <div id="card">
-                <button id="paper">
+                <button id="paper" onclick="playgame('paper')">
                     <img src="paper.png">
                     Paper
                 </button>
             </div>
             <div id="card">
-                <button id="seisor">
+                <button id="seisor" onclick="playgame('seisor')">
                     <img src="seisor.png">Scissors
                 </button>
             </div>
@@ -48,8 +48,11 @@
 
 
         <p id="score"></p>
+        <div>
+            <button id="reset">Reset score</button>
+            <button id="auto-play">Auto Play</button>
+        </div>
 
-        <button id="reset">Reset score</button>
 
     </div>
     <script src="index.js"></script>

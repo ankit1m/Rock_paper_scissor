@@ -1,8 +1,7 @@
 * {
-    margin: 0px;
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
-
 }
 
 html {
@@ -10,22 +9,21 @@ html {
 }
 
 body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    overflow-x: hidden;
     font-family: Arial, Helvetica, sans-serif;
     font-weight: bold;
     font-size: 18px;
-    background: radial-gradient(circle at center,
-            #1e3a8a 0%,
-            #0f172a 70%);
-    min-height: 100vh;
-    margin: 0;
-    scroll-behavior: hidden;
+    background: radial-gradient(circle at center, #1e3a8a 0%, #0f172a 70%);
 }
 
 #main_box {
     width: 90%;
-    height: 23%;
-    margin-left: 20px;
-    padding-top: 8px;
+    min-height: 110px;
+    margin: 0 auto;
+    padding: 8px;
     justify-content: center;
     display: flex;
     flex-wrap: wrap;
@@ -37,36 +35,13 @@ body {
 #rock,
 #paper,
 #seisor {
-    width: 70%;
+    width: 75%;
     height: 90%;
+    min-height: 70px;
     border: solid 1px;
     border-radius: 40px;
-    transition: transform 0.3s esae;
-    margin-left: 15%;
+    margin: 2px 0 0 15%;
     color: white;
-    margin-top: 2px;
-    object-position: center;
-    box-shadow: 0 0 22px rgba(56, 189, 248, 0.7);
-
-    transform: translateY(px) scale(1.04);
-}
-
-#rock:hover {
-    transform: scale(1.1);
-    box-shadow: 0 0 15px rgba(14, 31, 53, 0.6);
-
-}
-
-#paper:hover {
-    transform: scale(1.1);
-    box-shadow: 0 0 15px rgba(96, 165, 250, 0.6);
-
-}
-
-#seisor:hover {
-    transform: scale(1.1);
-    box-shadow: 0 0 15px rgba(96, 165, 250, 0.6);
-
 }
 
 #result {
@@ -90,8 +65,9 @@ img {
 }
 
 h1 {
-    font-size: 130%;
+    font-size: 160%;
     color: red;
+    animation: color 3s infinite;
 }
 
 .icon {
@@ -106,9 +82,20 @@ h1 {
 }
 
 #reset {
-    background-color: green;
-    margin-left: 40%;
-    font-size: 15px;
+    background-color: rgb(255, 53, 26);
+    padding: 5px;
+    margin-left: 30%;
+    font-size: 14px;
+    position: relative;
+    margin-top: 5%;
+    color: rgb(247, 244, 244);
+
+}
+
+#auto-play {
+    background-color: rgba(17, 226, 132, 0.912);
+    padding: 5px;
+    font-size: 14px;
     position: relative;
     margin-top: 5%;
     color: rgb(247, 244, 244);
@@ -156,31 +143,48 @@ h1 {
 }
 
 #game_box {
-    width: 400px;
+    width: 370px;
     height: 470px;
-    background-color: #1e3a8a;
+    background-color: #1068cd;
     border-radius: 15px;
-
-    margin-left: 30%;
+    margin: 10px auto 0;
     padding: 1%;
-
-    margin-top: 10px;
-
-
 }
 
+@keyframes color {
+    0% {
+        color: red;
+    }
+
+    30% {
+        color: #a7ff0e;
+    }
+
+    50% {
+        color: rgb(254, 88, 215);
+    }
+
+    70% {
+        color: rgb(244, 197, 9);
+    }
+
+    100% {
+        Color: rgb(255, 28, 104);
+    }
+}
 
 
 @media screen and (max-width:500px) {
     #game_box {
         width: 95%;
-        height: 470px;
-        background-color:sky-blue;
+        min-height: 470px;
+        height: auto;
+        background-color: rgba(9, 9, 163, 0.771);
         padding-top: 10%;
         border-radius: 2%;
-        margin-top: 10%;
-        margin-left: 2%;
-            border-radius: 15px;
+        margin: 0px auto 0px;
+        background-color: #1e3a8a;
+        border-radius: 15px;
         box-shadow:
             0px 5px 15px rgba(0, 123, 255, 0.4),
             0px 0px 30px rgba(0, 123, 255, 0.2);
@@ -191,15 +195,19 @@ h1 {
         font-family: Arial, Helvetica, sans-serif;
         font-weight: bold;
         font-size: 18px;
-        background-color:#E0F7FA;
+        background: radial-gradient(circle at center,
+                #1e3a8a 0%,
+                #0f172a 70%);
+        min-height: 100vh;
         margin: 0;
-        scroll-behavior: none;
+        scroll-behavior: hidden;
     }
 
     #main_box {
         width: 90%;
-        height: 23%;
-        margin-left: 2%;
+        min-height: 110px;
+        height: auto;
+        margin: 0 auto;
         padding-top: 8px;
         justify-content: center;
         display: flex;
@@ -216,29 +224,10 @@ h1 {
         height: 82%;
         border: solid rgb(83, 62, 178) .5px;
         border-radius: 40px;
-        transition: transform 0.3s esae;
-        margin-left: 15%;
+        margin: 2px 0 0 15%;
         color: white;
-        margin-top: 5px;
+        margin-top: 2px;
         object-position: center;
-    }
-
-    #rock:hover {
-        transform: scale(1.1);
-        box-shadow: 0 0 15px rgba(96, 165, 250, 0.6);
-
-    }
-
-    #paper:hover {
-        transform: scale(1.1);
-        box-shadow: 0 0 15px rgba(96, 165, 250, 0.6);
-
-    }
-
-    #seisor:hover {
-        transform: scale(1.1);
-        box-shadow: 0 0 15px rgba(96, 165, 250, 0.6);
-
     }
 
     #result {
@@ -262,7 +251,7 @@ h1 {
     }
 
     h1 {
-        font-size: 150%;
+        font-size: 130%;
         color: red;
     }
 
@@ -274,16 +263,21 @@ h1 {
     }
 
     .you {
-        margin-left: 10%;
+        margin-left: 5%;
     }
 
     #reset {
         background-color: green;
-        margin-left: 40%;
-        font-size: 15px;
+        margin-left: 30%;
+        font-size: 12px;
         position: relative;
         margin-top: 5%;
         color: rgb(247, 244, 244);
+
+    }
+
+    #auto-play {
+        font-size: 12px;
 
     }
 
